@@ -62,13 +62,6 @@ vscode "voidzero.vite-plus-extension-pack"
 vscode "vscode-icons-team.vscode-icons"
 vscode "vue.volar"
 vscode "hashicorp.terraform"
-vscode "vscjava.vscode-gradle"
-vscode "vscjava.vscode-java-pack"
-vscode "vscjava.vscode-java-debug"
-vscode "vscjava.vscode-java-test"
-vscode "vscjava.vscode-java-dependency"
-vscode "vscjava.vscode-maven"
-vscode "redhat.java"
 
 go "golang.org/x/tools/gopls"
 
